@@ -2,8 +2,8 @@ package config
 
 import (
 	"errors"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"github.com/analogj/go-util/utils"
-	"github.com/analogj/justvanish/pkg/models"
 	"github.com/spf13/viper"
 	"log"
 	"os"

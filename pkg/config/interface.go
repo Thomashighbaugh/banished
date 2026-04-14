@@ -1,7 +1,7 @@
 package config
 
 import (
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"github.com/spf13/viper"
 )
 

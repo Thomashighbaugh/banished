@@ -1,4 +1,4 @@
-module github.com/analogj/justvanish
+module github.com/Thomashighbaugh/banished
 
 go 1.25.0
 

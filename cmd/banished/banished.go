@@ -2,14 +2,14 @@ package main
 
 import (
 	"fmt"
+	deleteAction "github.com/Thomashighbaugh/banished/pkg/actions/delete"
+	donotsellAction "github.com/Thomashighbaugh/banished/pkg/actions/donotsell"
+	listAction "github.com/Thomashighbaugh/banished/pkg/actions/list"
+	requestAction "github.com/Thomashighbaugh/banished/pkg/actions/request"
+	updateregistryAction "github.com/Thomashighbaugh/banished/pkg/actions/update-registry"
+	"github.com/Thomashighbaugh/banished/pkg/config"
+	"github.com/Thomashighbaugh/banished/pkg/version"
 	"github.com/analogj/go-util/utils"
-	deleteAction "github.com/analogj/justvanish/pkg/actions/delete"
-	donotsellAction "github.com/analogj/justvanish/pkg/actions/donotsell"
-	listAction "github.com/analogj/justvanish/pkg/actions/list"
-	requestAction "github.com/analogj/justvanish/pkg/actions/request"
-	updateregistryAction "github.com/analogj/justvanish/pkg/actions/update-registry"
-	"github.com/analogj/justvanish/pkg/config"
-	"github.com/analogj/justvanish/pkg/version"
 	"github.com/fatih/color"
 	"github.com/sirupsen/logrus"
 	"github.com/urfave/cli"
@@ -33,8 +33,8 @@ func main() {
 	_ = configuration.ReadConfig("config.yaml") // Find and read the config file if it exists
 
 	app := &cli.App{
-		Name:     "vanish",
-		Usage:    "Tell databrokers to F#@% Off. Your data is your data, they shouldn't be monetizing your personal information without your knowledge.",
+		Name:     "banished",
+		Usage:    "Send CCPA data privacy requests to California data brokers. Tell them to banish your data from their systems.",
 		Version:  version.VERSION,
 		Compiled: time.Now(),
 
@@ -46,13 +46,13 @@ func main() {
 		},
 		Authors: []cli.Author{
 			cli.Author{
-				Name:  "Jason Kulatunga",
-				Email: "jason@thesparktree.com",
+				Name:  "Thomas Leon Highbaugh",
+				Email: "thighbaugh@zoho.com",
 			},
 		},
 		Before: func(c *cli.Context) error {
 
-			capsuleUrl := "AnalogJ/justvanish"
+			capsuleUrl := "Thomashighbaugh/banished"
 
 			versionInfo := fmt.Sprintf("%s.%s-%s\n", goos, goarch, version.VERSION)
 
@@ -140,6 +140,10 @@ func main() {
 						configuration.Set("action.org-id", c.String("org-id"))
 					}
 
+					if c.IsSet("start-from-letter") {
+						configuration.Set("action.start-from-letter", c.String("start-from-letter"))
+					}
+
 					if c.IsSet("dry-run") {
 						configuration.Set("action.dry-run", c.Bool("dry-run"))
 					}
@@ -165,6 +169,10 @@ func main() {
 					&cli.StringFlag{
 						Name:  "org-id",
 						Usage: "Filter by organization id",
+					},
+					&cli.StringFlag{
+						Name:  "start-from-letter",
+						Usage: "Start processing from companies beginning with this letter (A-Z)",
 					},
 					&cli.BoolFlag{
 						Name:  "dry-run",
@@ -194,6 +202,10 @@ func main() {
 						configuration.Set("action.org-id", c.String("org-id"))
 					}
 
+					if c.IsSet("start-from-letter") {
+						configuration.Set("action.start-from-letter", c.String("start-from-letter"))
+					}
+
 					if c.IsSet("dry-run") {
 						configuration.Set("action.dry-run", c.Bool("dry-run"))
 					}
@@ -219,6 +231,10 @@ func main() {
 					&cli.StringFlag{
 						Name:  "org-id",
 						Usage: "Filter by organization id",
+					},
+					&cli.StringFlag{
+						Name:  "start-from-letter",
+						Usage: "Start processing from companies beginning with this letter (A-Z)",
 					},
 					&cli.BoolFlag{
 						Name:  "dry-run",
@@ -278,6 +294,10 @@ func main() {
 						Name:  "org-id",
 						Usage: "Filter by organization id",
 					},
+					&cli.StringFlag{
+						Name:  "start-from-letter",
+						Usage: "Start processing from companies beginning with this letter (A-Z)",
+					},
 					&cli.BoolFlag{
 						Name:  "dry-run",
 						Usage: "Dry run mode",
@@ -303,6 +323,10 @@ func main() {
 					}
 					if c.IsSet("org-id") {
 						configuration.Set("action.org-id", c.String("org-id"))
+					}
+
+					if c.IsSet("start-from-letter") {
+						configuration.Set("action.start-from-letter", c.String("start-from-letter"))
 					}
 
 					if c.IsSet("dry-run") {

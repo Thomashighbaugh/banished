@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/analogj/justvanish/pkg/config"
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/pkg/config"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"github.com/fatih/color"
 	"github.com/sirupsen/logrus"
 	"gopkg.in/yaml.v3"

@@ -2,9 +2,9 @@ package actions
 
 import (
 	"fmt"
-	"github.com/analogj/justvanish/pkg/config"
-	"github.com/analogj/justvanish/pkg/helpers"
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/pkg/config"
+	"github.com/Thomashighbaugh/banished/pkg/helpers"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"github.com/sirupsen/logrus"
 	"strings"
 )
@@ -23,7 +23,8 @@ type NonCompliantCompany struct {
 
 func (a *CommonAction) Start() error {
 	orgList, err := helpers.OrganizationList(&helpers.OrganizationListFilter{
-		OrganizationId: a.Configuration.GetString("action.org-id"),
+		OrganizationId:  a.Configuration.GetString("action.org-id"),
+		StartFromLetter: a.Configuration.GetString("action.start-from-letter"),
 	})
 	if err != nil {
 		return err

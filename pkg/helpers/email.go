@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"github.com/xhit/go-simple-mail/v2"
 	"io/ioutil"
 	"net/http"
@@ -178,7 +178,7 @@ type etherealAccount struct {
 // It's a completely free anti-transactional email service where messages never get delivered.
 func EmailTestSmtpConfig() (*models.SmtpConfig, error) {
 
-	values := map[string]string{"requestor": "justvanish", "version": "0.0.1"}
+	values := map[string]string{"requestor": "banished", "version": "0.0.1"}
 	jsonData, err := json.Marshal(values)
 	if err != nil {
 		return nil, err

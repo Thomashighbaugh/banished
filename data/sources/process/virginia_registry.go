@@ -1,8 +1,8 @@
 package process
 
 import (
-	"github.com/analogj/justvanish/data/sources/sanitize"
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/data/sources/sanitize"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"github.com/gocarina/gocsv"
 	"os"
 	"strings"

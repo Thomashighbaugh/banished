@@ -1,7 +1,7 @@
 package config
 
 import (
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"github.com/stretchr/testify/require"
 	"os"
 	"strings"
@@ -97,9 +97,9 @@ func TestConfiguration_ShouldUnmarshalUserConfig(t *testing.T) {
 
 func TestConfiguration_ShouldUnmarshalSmtpConfig(t *testing.T) {
 	//setup
-	defer UnsetEnv("VANISH_")()
-	os.Setenv("VANISH_SMTP_USERNAME", "test@example.com")
-	os.Setenv("VANISH_SMTP_PASSWORD", "my-secure-password")
+	defer UnsetEnv("BANISHED_")()
+	os.Setenv("BANISHED_SMTP_USERNAME", "test@example.com")
+	os.Setenv("BANISHED_SMTP_PASSWORD", "my-secure-password")
 	testConfig, _ := Create()
 
 	//test

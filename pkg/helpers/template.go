@@ -3,8 +3,8 @@ package helpers
 import (
 	"bytes"
 	"fmt"
-	"github.com/analogj/justvanish/data"
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/data"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"text/template"
 	"time"
 )

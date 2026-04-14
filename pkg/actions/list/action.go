@@ -2,9 +2,9 @@ package list
 
 import (
 	"fmt"
+	"github.com/Thomashighbaugh/banished/pkg/config"
+	"github.com/Thomashighbaugh/banished/pkg/helpers"
 	"github.com/analogj/go-util/utils"
-	"github.com/analogj/justvanish/pkg/config"
-	"github.com/analogj/justvanish/pkg/helpers"
 	"github.com/fatih/color"
 	"github.com/sirupsen/logrus"
 	"strings"
@@ -34,7 +34,8 @@ func (a *ListAction) Start() error {
 	foundOrganizations := []foundOrg{}
 
 	orgIds, err := helpers.OrganizationList(&helpers.OrganizationListFilter{
-		OrganizationId: a.configuration.GetString("action.org-id"),
+		OrganizationId:  a.configuration.GetString("action.org-id"),
+		StartFromLetter: a.configuration.GetString("action.start-from-letter"),
 	})
 	if err != nil {
 		return err

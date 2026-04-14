@@ -1,8 +1,8 @@
 package request
 
 import (
-	"github.com/analogj/justvanish/pkg/actions"
-	"github.com/analogj/justvanish/pkg/config"
+	"github.com/Thomashighbaugh/banished/pkg/actions"
+	"github.com/Thomashighbaugh/banished/pkg/config"
 	"github.com/sirupsen/logrus"
 )
 

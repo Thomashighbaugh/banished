@@ -7,13 +7,14 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/analogj/justvanish/data"
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/data"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"gopkg.in/yaml.v3"
 )
 
 type OrganizationListFilter struct {
-	OrganizationId string
+	OrganizationId  string
+	StartFromLetter string
 }
 
 func OrganizationList(filter *OrganizationListFilter) ([]string, error) {
@@ -76,6 +77,21 @@ func OrganizationList(filter *OrganizationListFilter) ([]string, error) {
 
 	//sort the list for consistency (and eventually support --continue)
 	sort.Strings(filteredOrganizationIds)
+
+	// Apply start-from-letter filter if specified
+	if filter != nil && len(filter.StartFromLetter) > 0 {
+		startLetter := strings.ToLower(filter.StartFromLetter)
+		var filteredFromLetter []string
+
+		for _, orgId := range filteredOrganizationIds {
+			firstChar := strings.ToLower(string(orgId[0]))
+			// Include organizations starting from the specified letter onwards
+			if firstChar >= startLetter {
+				filteredFromLetter = append(filteredFromLetter, orgId)
+			}
+		}
+		filteredOrganizationIds = filteredFromLetter
+	}
 
 	return filteredOrganizationIds, nil
 }

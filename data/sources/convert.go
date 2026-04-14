@@ -2,8 +2,8 @@ package main
 
 import (
 	"fmt"
-	"github.com/analogj/justvanish/data/sources/process"
-	"github.com/analogj/justvanish/pkg/models"
+	"github.com/Thomashighbaugh/banished/data/sources/process"
+	"github.com/Thomashighbaugh/banished/pkg/models"
 	"gopkg.in/yaml.v3"
 	"io/ioutil"
 	"log"

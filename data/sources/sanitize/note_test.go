@@ -1,7 +1,7 @@
 package sanitize_test
 
 import (
-	"github.com/analogj/justvanish/data/sources/sanitize"
+	"github.com/Thomashighbaugh/banished/data/sources/sanitize"
 	"github.com/stretchr/testify/require"
 	"strings"
 	"testing"
