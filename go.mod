@@ -7,7 +7,7 @@ require (
 	github.com/fatih/color v1.13.0
 	github.com/gocarina/gocsv v0.0.0-20220531201732-5f969b02b902
 	github.com/santhosh-tekuri/jsonschema/v5 v5.0.0
-	github.com/sirupsen/logrus v1.8.1
+	github.com/sirupsen/logrus v1.8.3
 	github.com/spf13/viper v1.10.1
 	github.com/stretchr/testify v1.7.2
 	github.com/urfave/cli v1.22.9
