@@ -1,0 +1,17 @@
+organization_name: Truth Now LLC
+website: https://www.checksecrets.com/privacy
+contact:
+    mail: []
+    email:
+        - address: support@checksecrets.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Checksecrets, PeopleSearchUSA, inmate searcher, SealedRecords)'
+last_updated: 2026-04-14T03:37:07.147519602-04:00

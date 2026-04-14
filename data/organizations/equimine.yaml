@@ -1,0 +1,15 @@
+organization_name: Equimine
+website: https://www.propstream.com/privacy-request-form
+contact:
+    mail: []
+    email:
+        - address: privacyinquiry@propstream.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: PropStream)'
+last_updated: 2026-04-13T23:31:54.291448942-04:00

@@ -1,0 +1,17 @@
+organization_name: Equifax Workforce Solutions LLC
+website: https://www.equifax.com/personal/my-privacy/
+contact:
+    mail: []
+    email:
+        - address: usprivacy@equifax.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.113843573-04:00

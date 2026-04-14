@@ -1,0 +1,17 @@
+organization_name: Cision US, Inc
+website: https://portals.dporganizer.com/fa778b0e-817f-4c96-b13d-e2b614470033
+contact:
+    mail: []
+    email:
+        - address: DPO@cision.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.121020684-04:00

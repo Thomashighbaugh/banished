@@ -1,0 +1,17 @@
+organization_name: Catalina Marketing Corporation
+website: https://www.catalina.com/legal#privacy-notice
+contact:
+    mail: []
+    email:
+        - address: privacyteam@catalina.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.108693145-04:00

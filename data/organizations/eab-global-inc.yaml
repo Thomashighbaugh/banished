@@ -1,0 +1,17 @@
+organization_name: EAB Global, Inc.
+website: https://www.eab.com/privacy-policy-2/
+contact:
+    mail: []
+    email:
+        - address: legal@eab.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.132772753-04:00

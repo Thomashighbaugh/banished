@@ -1,0 +1,17 @@
+organization_name: BH MARKETING GROUP LLC
+website: https://www.usmarketinggrp.com/privacy-policy/#CCPA
+contact:
+    mail: []
+    email:
+        - address: PRIVACY@usmarketinggrp.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: US Marketing Group)'
+last_updated: 2026-04-14T03:37:07.122744423-04:00

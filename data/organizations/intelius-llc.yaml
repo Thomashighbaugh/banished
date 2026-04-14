@@ -1,0 +1,17 @@
+organization_name: Intelius, LLC
+website: https://www.intelius.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: support@mailer.intelius.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Intelius, US Search & US Search Pro)'
+last_updated: 2026-04-14T03:37:07.115620393-04:00

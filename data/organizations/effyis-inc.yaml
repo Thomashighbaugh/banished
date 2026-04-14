@@ -1,0 +1,17 @@
+organization_name: Effyis, Inc.
+website: https://www.socialgist.ai/privacy-and-terms
+contact:
+    mail: []
+    email:
+        - address: info@socialgist.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Socialgist)'
+last_updated: 2026-04-14T03:37:07.1856256-04:00

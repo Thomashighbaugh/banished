@@ -1,0 +1,17 @@
+organization_name: FreeWheel Media Inc
+website: https://www.freewheel.com/privacy-policy#tab2_section2_6
+contact:
+    mail: []
+    email:
+        - address: legalnotices@freewheel.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.179048864-04:00

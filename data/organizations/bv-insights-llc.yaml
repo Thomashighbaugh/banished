@@ -1,0 +1,17 @@
+organization_name: BV Insights LLC
+website: https://www.big-village.com/do-not-sell-or-share-my-personal-information/
+contact:
+    mail: []
+    email:
+        - address: legal@big-village.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Big Village)'
+last_updated: 2026-04-14T03:37:07.195096602-04:00

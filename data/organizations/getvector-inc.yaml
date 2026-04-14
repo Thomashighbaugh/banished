@@ -1,0 +1,17 @@
+organization_name: GetVector, Inc.
+website: https://www.vector.co/legal/privacy
+contact:
+    mail: []
+    email:
+        - address: security@vector.co
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Vector)'
+last_updated: 2026-04-14T03:37:07.206532099-04:00

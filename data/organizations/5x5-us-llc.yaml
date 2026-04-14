@@ -1,0 +1,17 @@
+organization_name: 5X5 US, LLC
+website: https://5x5data.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: contact@join5x5.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.192840553-04:00

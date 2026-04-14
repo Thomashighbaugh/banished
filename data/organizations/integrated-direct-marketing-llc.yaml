@@ -1,0 +1,17 @@
+organization_name: Integrated Direct Marketing, LLC
+website: https://www.idm.us.com/do-not-sell-my-personal-information/
+contact:
+    mail: []
+    email:
+        - address: ccpa@idm.us.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: IDM, LLC)'
+last_updated: 2026-04-14T03:37:07.121501086-04:00

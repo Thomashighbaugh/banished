@@ -1,0 +1,17 @@
+organization_name: Rich Media LLC
+website: https://www.richmediallc.com/do-not-sell-my-personal-information/
+contact:
+    mail: []
+    email:
+        - address: jeff@richmediallc.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.127424753-04:00

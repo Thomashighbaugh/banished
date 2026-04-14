@@ -1,0 +1,17 @@
+organization_name: All Good Media, LLC
+website: https://www.attribits.com/do-not-sell
+contact:
+    mail: []
+    email:
+        - address: compliance@attribits.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Attribits)'
+last_updated: 2026-04-14T03:37:07.173455567-04:00

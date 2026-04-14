@@ -1,0 +1,17 @@
+organization_name: Insightbridge LLC
+website: https://www.mylife.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: membersupport@mylife.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: MyLife)'
+last_updated: 2026-04-14T03:37:07.127924081-04:00

@@ -1,0 +1,17 @@
+organization_name: Revenue Roll Inc.
+website: https://app.termly.io/dsar/ee5088c4-5eb2-475c-a9ea-9376f1b70eb6
+contact:
+    mail: []
+    email:
+        - address: info@revenueroll.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.207070835-04:00

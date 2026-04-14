@@ -1,0 +1,17 @@
+organization_name: HealthLink Dimensions, LLC
+website: https://www.healthlinkdimensions.com/consumerprivacyrights
+contact:
+    mail: []
+    email:
+        - address: privacy@healthlinkdimensions.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.139972874-04:00

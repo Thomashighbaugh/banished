@@ -1,0 +1,17 @@
+organization_name: Lead411 Corporation
+website: https://www.lead411.com/your-privacy-choices/
+contact:
+    mail: []
+    email:
+        - address: tom@lead411.io
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.13134184-04:00

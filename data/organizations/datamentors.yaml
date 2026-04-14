@@ -1,0 +1,15 @@
+organization_name: DataMentors
+website: https://porchgroupmedia.com/inbound/do-not-sell-my-personal-information/; datarightsrequest.porchgroupmedia.com/; porchgroupmedia.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: mtaves@porchgroupmedia.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Porch Group Media)'
+last_updated: 2026-04-13T23:31:54.307894296-04:00

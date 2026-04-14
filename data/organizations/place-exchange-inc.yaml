@@ -1,0 +1,17 @@
+organization_name: Place Exchange, Inc.
+website: https://www.placeexchange.com/do-not-sell-my-information
+contact:
+    mail: []
+    email:
+        - address: privacy@placeexchange.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.201732957-04:00

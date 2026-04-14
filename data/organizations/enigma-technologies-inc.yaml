@@ -1,0 +1,17 @@
+organization_name: Enigma Technologies, Inc.
+website: https://www.enigma.com/company/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: privacy@enigma.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.130636133-04:00

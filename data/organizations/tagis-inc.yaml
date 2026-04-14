@@ -1,0 +1,17 @@
+organization_name: Tagis, Inc.
+website: https://www.amplemarket.com/legal/privacy
+contact:
+    mail: []
+    email:
+        - address: privacy@amplemarket.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Amplemarket)'
+last_updated: 2026-04-14T03:37:07.099584603-04:00

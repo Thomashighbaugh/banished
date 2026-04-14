@@ -1,0 +1,17 @@
+organization_name: Scalable Commerce, LLC
+website: https://www.kidslivesafe.com/help-center/privacy-requests
+contact:
+    mail: []
+    email:
+        - address: privacyinfo@kidslivesafe.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Kids Live Safe, Quick Public Records)'
+last_updated: 2026-04-14T03:37:07.168449473-04:00

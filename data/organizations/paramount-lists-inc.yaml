@@ -1,0 +1,17 @@
+organization_name: Paramount Lists, Inc.
+website: https://www.paramountdirectmarketing.com/privacy-policy.php
+contact:
+    mail: []
+    email:
+        - address: ccpa@paramountdirectmarketing.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Paramount Direct Marketing)'
+last_updated: 2026-04-14T03:37:07.111380053-04:00

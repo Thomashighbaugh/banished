@@ -1,0 +1,17 @@
+organization_name: Komodo Health, Inc.
+website: https://www.komodohealth.com/privacy-notice/
+contact:
+    mail: []
+    email:
+        - address: trust-and-safety@komodohealth.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.159364107-04:00

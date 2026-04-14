@@ -1,0 +1,17 @@
+organization_name: GetEmails LLC
+website: https://www.retention.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: support@retention.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Retention.com, RB2B)'
+last_updated: 2026-04-14T03:37:07.116876907-04:00

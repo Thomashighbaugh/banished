@@ -1,0 +1,17 @@
+organization_name: TruthFinder, LLC
+website: https://www.truthfinder.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: help@truthfinder.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.116134553-04:00

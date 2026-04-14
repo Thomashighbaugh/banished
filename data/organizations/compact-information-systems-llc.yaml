@@ -1,0 +1,17 @@
+organization_name: Compact Information Systems, LLC
+website: https://www.deepsync.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy.compliance@deepsync.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: HomeData)'
+last_updated: 2026-04-14T03:37:07.165199985-04:00

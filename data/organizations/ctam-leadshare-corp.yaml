@@ -1,0 +1,17 @@
+organization_name: CTAM LeadShare Corp.
+website: https://www.smartmove.us/company/privacy
+contact:
+    mail: []
+    email:
+        - address: compliance@ctam.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Smart Move)'
+last_updated: 2026-04-14T03:37:07.125949482-04:00

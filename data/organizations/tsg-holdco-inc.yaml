@@ -1,0 +1,17 @@
+organization_name: TSG Holdco, Inc.
+website: https://www.finthrive.com/privacy-notice-for-california-residents
+contact:
+    mail: []
+    email:
+        - address: tsg@finthrive.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.137081118-04:00

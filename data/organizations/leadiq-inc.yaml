@@ -1,0 +1,17 @@
+organization_name: LeadIQ, Inc
+website: https://www.leadiq.com/privacy-center
+contact:
+    mail: []
+    email:
+        - address: privacy@leadiq.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.100098981-04:00

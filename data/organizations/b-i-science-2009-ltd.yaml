@@ -1,0 +1,17 @@
+organization_name: B.I Science (2009) Ltd
+website: https://www.biscience.com/ccpa/
+contact:
+    mail: []
+    email:
+        - address: dpo@bisceince.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.205346405-04:00

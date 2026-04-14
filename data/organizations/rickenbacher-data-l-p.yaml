@@ -1,0 +1,17 @@
+organization_name: Rickenbacher Data L.P.
+website: https://www.datamasters.org/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: sales@datamasters.org
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Datamasters)'
+last_updated: 2026-04-14T03:37:07.21040597-04:00

@@ -1,0 +1,17 @@
+organization_name: Anne Lewis Strategies, LLC
+website: https://www.missionwired.com/privacy-policy/#caprivacy
+contact:
+    mail: []
+    email:
+        - address: info@missionwired.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: MissionWired)'
+last_updated: 2026-04-14T03:37:07.197823635-04:00

@@ -1,0 +1,17 @@
+organization_name: ZS Associates, Inc.
+website: https://www.zs.com/data-request
+contact:
+    mail: []
+    email:
+        - address: dataprivacy@zs.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.153510033-04:00

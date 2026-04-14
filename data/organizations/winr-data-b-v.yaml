@@ -1,0 +1,17 @@
+organization_name: WINR Data B.V.
+website: https://www.winrdata.com/privacy-policy-us/
+contact:
+    mail: []
+    email:
+        - address: privacy@winrdata.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: WINR Data Pty Ltd.)'
+last_updated: 2026-04-14T03:37:07.091695854-04:00

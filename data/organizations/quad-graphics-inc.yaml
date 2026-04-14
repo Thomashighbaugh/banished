@@ -1,0 +1,17 @@
+organization_name: Quad/Graphics, Inc.
+website: https://www.quad.com/legal/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: databroker@quad.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Quad, Rise)'
+last_updated: 2026-04-14T03:37:07.105715792-04:00

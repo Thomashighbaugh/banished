@@ -1,0 +1,17 @@
+organization_name: BeenVerified, Inc. and its subsidiaries and affiliates
+website: https://www.beenverified.com/svc/optout/search/comprehensive_optouts
+contact:
+    mail: []
+    email:
+        - address: privacy@moneybot5000.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.10648998-04:00

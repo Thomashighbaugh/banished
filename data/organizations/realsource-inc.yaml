@@ -1,0 +1,17 @@
+organization_name: RealSource, Inc
+website: https://www.realsourcedata.com/do-not-sell-my-personal-information
+contact:
+    mail: []
+    email:
+        - address: privacy@realsourcedata.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.170900418-04:00

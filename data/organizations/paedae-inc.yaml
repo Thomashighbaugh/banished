@@ -1,0 +1,17 @@
+organization_name: PaeDae, Inc.
+website: https://www.infillion.com/legal/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@infillion.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Infillion)'
+last_updated: 2026-04-14T03:37:07.124877835-04:00

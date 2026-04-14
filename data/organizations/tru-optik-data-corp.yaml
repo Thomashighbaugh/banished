@@ -1,0 +1,17 @@
+organization_name: Tru Optik Data Corp.
+website: https://www.transunion.com/consumer-privacy
+contact:
+    mail: []
+    email:
+        - address: usprivacy@transunion.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.17068783-04:00

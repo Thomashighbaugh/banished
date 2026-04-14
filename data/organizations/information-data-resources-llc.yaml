@@ -1,0 +1,17 @@
+organization_name: Information Data Resources, LLC
+website: https://www.publicinfoservices.com/help-center/privacy
+contact:
+    mail: []
+    email:
+        - address: privacyinfo@publicinfoservices.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Public Information Services)'
+last_updated: 2026-04-14T03:37:07.150817-04:00

@@ -1,0 +1,15 @@
+organization_name: Datanyze
+website: https://www.datanyze.com/privacy-center
+contact:
+    mail: []
+    email:
+        - address: bubba.nunnery@zoominfo.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.279312348-04:00

@@ -1,0 +1,17 @@
+organization_name: Cognism, Inc.
+website: https://www.cognism.com/data-opt-out
+contact:
+    mail: []
+    email:
+        - address: privacy@cognism.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.181861821-04:00

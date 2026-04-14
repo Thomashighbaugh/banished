@@ -1,0 +1,17 @@
+organization_name: The Data Group
+website: https://www.thedatagroup.com/california-consumer-privacy-act/
+contact:
+    mail: []
+    email:
+        - address: compliance@thedatagroup.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.17122406-04:00

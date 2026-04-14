@@ -1,0 +1,15 @@
+organization_name: NetWise
+website: https://www.dnb.com/about-us/data-transparency.html
+contact:
+    mail: []
+    email:
+        - address: privacy@netwisedata.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.285835485-04:00

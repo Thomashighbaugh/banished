@@ -1,0 +1,17 @@
+organization_name: Lead Intelligence, Inc.
+website: https://urldefense.com/v3/__https://marketing.verisk.com/privacy-center/__;!!Em4Sr2I!NyGTB8tP4SclzQ6I6EcsO-OvvZ7Avwx_vdjNmT47Dk6Ya9xUpuFj50pXKSiqqP0VBBzBMjMfqAvJ4rgtdVtN_tBEtw$
+contact:
+    mail: []
+    email:
+        - address: vmsprivacy@verisk.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Verisk Marketing Solutions)'
+last_updated: 2026-04-14T03:37:07.127668033-04:00

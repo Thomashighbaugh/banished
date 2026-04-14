@@ -1,0 +1,17 @@
+organization_name: Knower Tech USA, LLC
+website: https://www.rbarrel.com/opt-out
+contact:
+    mail: []
+    email:
+        - address: info@knowertech.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: RainBarrel)'
+last_updated: 2026-04-14T03:37:07.196839376-04:00

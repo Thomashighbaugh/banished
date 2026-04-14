@@ -1,0 +1,17 @@
+organization_name: Connected Investors, LLC
+website: https://connectedinvestors.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: dataprivacy@connectedinvestors.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.151307774-04:00

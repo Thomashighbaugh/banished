@@ -1,0 +1,17 @@
+organization_name: Specialists Marketing Services, Inc.
+website: https://www.sms-inc.com/privacy-notice/
+contact:
+    mail: []
+    email:
+        - address: dataprivacyteam@sms-inc.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.160340235-04:00

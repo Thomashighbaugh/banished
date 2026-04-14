@@ -1,0 +1,17 @@
+organization_name: Audience Mix LLC
+website: https://www.audiencemix.net/do-no-sell-or-share-my-personal-informat
+contact:
+    mail: []
+    email:
+        - address: privacy@audiencemix.net
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.208640437-04:00

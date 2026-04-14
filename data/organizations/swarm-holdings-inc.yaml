@@ -1,0 +1,17 @@
+organization_name: Swarm Holdings, Inc.
+website: https://www.theswarm.com/privacy
+contact:
+    mail: []
+    email:
+        - address: hello@theswarm.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: The Swarm)'
+last_updated: 2026-04-14T03:37:07.08913365-04:00

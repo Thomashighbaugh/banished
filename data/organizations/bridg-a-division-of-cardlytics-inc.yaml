@@ -1,0 +1,17 @@
+organization_name: Bridg, a division of Cardlytics, Inc.
+website: https://www.bridg.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: privacy@bridg.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Bridg)'
+last_updated: 2026-04-14T03:37:07.141700291-04:00

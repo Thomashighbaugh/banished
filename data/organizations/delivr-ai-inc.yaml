@@ -1,0 +1,17 @@
+organization_name: Delivr.ai Inc
+website: https://dsrp.pii.ai/p/7886d230-6f28-42d6-ba95-7d141f0a6520/submit.html
+contact:
+    mail: []
+    email:
+        - address: support@delivr.ai
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.153990877-04:00

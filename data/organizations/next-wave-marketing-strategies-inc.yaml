@@ -1,0 +1,17 @@
+organization_name: Next Wave Marketing Strategies, Inc
+website: https://www.agedleadstore.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: troy@nextwavemarketingstrategies.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Aged Lead Store)'
+last_updated: 2026-04-14T03:37:07.19460665-04:00

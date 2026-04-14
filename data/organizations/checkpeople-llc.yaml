@@ -1,0 +1,17 @@
+organization_name: CheckPeople, LLC
+website: https://www.checkpeople.com/do-not-sell-info
+contact:
+    mail: []
+    email:
+        - address: operations@checkpeople.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.154957487-04:00

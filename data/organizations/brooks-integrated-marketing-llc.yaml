@@ -1,0 +1,17 @@
+organization_name: Brooks Integrated Marketing, LLC
+website: https://www.brooksim.com/privacy-form
+contact:
+    mail: []
+    email:
+        - address: privacy@brooksim.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.120045463-04:00

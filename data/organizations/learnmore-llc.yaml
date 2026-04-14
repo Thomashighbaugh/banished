@@ -1,0 +1,17 @@
+organization_name: LearnMore, LLC
+website: https://www.learnmore.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: operations@learnmore.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.207490672-04:00

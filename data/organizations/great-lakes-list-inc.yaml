@@ -1,0 +1,17 @@
+organization_name: Great Lakes List, Inc.
+website: https://www.greatlakeslists.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: ccpa@greatlakeslists.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Great Lakes List Management)'
+last_updated: 2026-04-14T03:37:07.118832726-04:00

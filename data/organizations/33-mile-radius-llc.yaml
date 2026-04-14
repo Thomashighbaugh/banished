@@ -1,0 +1,17 @@
+organization_name: 33 Mile Radius LLC
+website: https://www.33mileradius.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@33mileradius.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: EverConnect)'
+last_updated: 2026-04-14T03:37:07.168176994-04:00

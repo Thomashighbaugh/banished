@@ -1,0 +1,17 @@
+organization_name: Telesign Corporation
+website: https://www.telesign.com/privacy-requests
+contact:
+    mail: []
+    email:
+        - address: california-opt-out@telesign.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.139264022-04:00

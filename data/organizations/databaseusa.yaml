@@ -1,0 +1,15 @@
+organization_name: DatabaseUSA
+website: https://privacycompliance.biz/databaseusa-ccpa/
+contact:
+    mail: []
+    email:
+        - address: Privacy@databaseusa.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.289780564-04:00

@@ -1,0 +1,15 @@
+organization_name: ResearchUSA
+website: https://privacycompliance.biz/researchusallc-ccpa/
+contact:
+    mail: []
+    email:
+        - address: privacy@researchusallc.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.290088197-04:00

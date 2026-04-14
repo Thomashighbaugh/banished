@@ -1,0 +1,17 @@
+organization_name: EverView HoldCo, Inc
+website: https://www.evertrue.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: genius@evertrue.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: EverTrue and DonorSearcch)'
+last_updated: 2026-04-14T03:37:07.211885316-04:00

@@ -1,0 +1,17 @@
+organization_name: Virtual Marketing LLC
+website: https://www.fusion92.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: databroker@fusion92.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Fusion92)'
+last_updated: 2026-04-14T03:37:07.189028896-04:00

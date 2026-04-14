@@ -1,0 +1,17 @@
+organization_name: Indiemark LLC
+website: https://www.blackbox.email/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: privacy@emailindustries.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Email Industries)'
+last_updated: 2026-04-14T03:37:07.151790288-04:00

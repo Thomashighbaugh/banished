@@ -1,0 +1,17 @@
+organization_name: Kargo Global LLC
+website: https://www.kargo.com/ccpa
+contact:
+    mail: []
+    email:
+        - address: accounting@kargo.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.143545874-04:00

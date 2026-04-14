@@ -1,0 +1,17 @@
+organization_name: Bachmanity Inc.
+website: https://www.aviato.co/legal/privacy
+contact:
+    mail: []
+    email:
+        - address: privacy@aviato.co
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Aviato)'
+last_updated: 2026-04-14T03:37:07.207284394-04:00

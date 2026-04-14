@@ -1,0 +1,17 @@
+organization_name: TechTarget, Inc.
+website: https://www.techtarget.com/ccpa-privacy-notice/
+contact:
+    mail: []
+    email:
+        - address: privacy@techtarget.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Informa TechTarget)'
+last_updated: 2026-04-14T03:37:07.102064844-04:00

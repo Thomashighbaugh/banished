@@ -1,0 +1,17 @@
+organization_name: SBFE, LLC
+website: https://www.sbfe.org/connect/ccpa
+contact:
+    mail: []
+    email:
+        - address: info@sbfe.org
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.197078443-04:00

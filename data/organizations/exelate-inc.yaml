@@ -1,0 +1,17 @@
+organization_name: eXelate Inc.
+website: https://www.nielsen.com/legal/privacy-principles/nielsen-marketing-cloud-services-privacy-statement
+contact:
+    mail: []
+    email:
+        - address: privacy.department@nielsen.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Nielsen Marketing Cloud)'
+last_updated: 2026-04-14T03:37:07.14740894-04:00

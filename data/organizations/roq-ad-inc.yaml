@@ -1,0 +1,17 @@
+organization_name: Roq.ad Inc.
+website: https://www.roq.ad/privacy-policy-roqad/
+contact:
+    mail: []
+    email:
+        - address: carsten@roq.ad
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.138777291-04:00

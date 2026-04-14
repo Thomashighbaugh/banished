@@ -1,0 +1,20 @@
+organization_name: Stirista, LLC
+website: https://www.stirista.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: info@stirista.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: |-
+    Data broker registered with California Privacy Protection Agency (DBA: Stirista, 123Push, LBDigital, Media Source Solutions (MSS), Customer Portfolios ,
+    Portfolio Solutions, Ameribase Digital, Lighthouse Lists,
+    Andrews Wharton, Adstir, List Builder 360, List Connection, Magnetik)
+last_updated: 2026-04-14T03:37:07.088858678-04:00

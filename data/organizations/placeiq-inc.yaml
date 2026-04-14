@@ -1,0 +1,17 @@
+organization_name: PlaceIQ, Inc.
+website: https://www.precisely.com/legal/privacy-policy/your-privacy-choices
+contact:
+    mail: []
+    email:
+        - address: placeiq.privacy@precisely.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Precisely PlaceIQ, PIQ, PlaceIQ)'
+last_updated: 2026-04-14T03:37:07.096699456-04:00

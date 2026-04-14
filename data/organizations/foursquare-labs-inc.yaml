@@ -1,0 +1,17 @@
+organization_name: Foursquare Labs, Inc.
+website: https://foursquare.com/legal/privacy-center/#media_and_text-v1-a6c0cbed-2fee-4ad0-b939-c63322c4165a
+contact:
+    mail: []
+    email:
+        - address: privacy@foursquare.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.136359635-04:00

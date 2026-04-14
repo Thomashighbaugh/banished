@@ -1,0 +1,17 @@
+organization_name: StatSocial, Inc
+website: https://www.statsocial.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: privacy@statsocial.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.172369054-04:00

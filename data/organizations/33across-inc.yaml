@@ -1,0 +1,17 @@
+organization_name: 33Across, Inc.
+website: https://www.33across.com/privacy-policy/ccpa-notice/
+contact:
+    mail: []
+    email:
+        - address: privacy@33across.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.129658166-04:00

@@ -1,0 +1,17 @@
+organization_name: CrawlBee Corp
+website: https://www.crawlbee.com/optout
+contact:
+    mail: []
+    email:
+        - address: privacy@crawlbee.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.183644132-04:00

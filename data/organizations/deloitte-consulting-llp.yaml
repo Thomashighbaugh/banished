@@ -1,0 +1,17 @@
+organization_name: Deloitte Consulting LLP
+website: https://www2.deloitte.com/us/en/footerlinks1/predictrisk-privacy-notice.html
+contact:
+    mail: []
+    email:
+        - address: usprivacyquestions@deloitte.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.163478207-04:00

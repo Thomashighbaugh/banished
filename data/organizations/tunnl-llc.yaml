@@ -1,0 +1,17 @@
+organization_name: Tunnl, LLC
+website: https://www.tunnldata.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: info@tunnldata.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.200308307-04:00

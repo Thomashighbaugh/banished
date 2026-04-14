@@ -1,0 +1,17 @@
+organization_name: DT Client Services, LLC
+website: https://www.thedatatrust.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@thedatatrust.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Data Trust)'
+last_updated: 2026-04-14T03:37:07.100828841-04:00

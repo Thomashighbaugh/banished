@@ -1,0 +1,17 @@
+organization_name: Giant Partners, Inc.
+website: https://www.giantpartners.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: compliancesupport@giantpartners.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: List Giant)'
+last_updated: 2026-04-14T03:37:07.188065644-04:00

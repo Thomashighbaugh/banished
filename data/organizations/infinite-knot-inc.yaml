@@ -1,0 +1,17 @@
+organization_name: Infinite Knot Inc.
+website: https://www.contacts411.com/data-policy
+contact:
+    mail: []
+    email:
+        - address: barrygold@contacts411.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Contacts411)'
+last_updated: 2026-04-14T03:37:07.196327644-04:00

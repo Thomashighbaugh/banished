@@ -1,0 +1,17 @@
+organization_name: Infinite Media Concepts Inc
+website: https://www.mailinglists.com/about/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: sheck@mlxp.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Mailinglists.com)'
+last_updated: 2026-04-14T03:37:07.106229731-04:00

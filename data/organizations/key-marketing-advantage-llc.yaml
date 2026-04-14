@@ -1,0 +1,17 @@
+organization_name: Key Marketing Advantage, LLC
+website: https://www.keymarketingcorp.com/do_not_use_my_personal_information
+contact:
+    mail: []
+    email:
+        - address: privacy@keymarketingadvantage.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.145447558-04:00

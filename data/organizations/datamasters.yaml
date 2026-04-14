@@ -1,0 +1,15 @@
+organization_name: Datamasters
+website: https://www.datamasters.org/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: davidrickenbacher@gmail.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.322088369-04:00

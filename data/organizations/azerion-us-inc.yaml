@@ -1,0 +1,17 @@
+organization_name: Azerion US Inc.
+website: https://www.hybridtheory.com/privacy-notice/
+contact:
+    mail: []
+    email:
+        - address: dpo_hybridtheory@azerion.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.160100801-04:00

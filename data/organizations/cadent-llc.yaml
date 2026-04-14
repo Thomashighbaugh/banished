@@ -1,0 +1,17 @@
+organization_name: Cadent, LLC
+website: https://www.cadent.tv/your-privacy-choices/
+contact:
+    mail: []
+    email:
+        - address: privacy@cadent.tv
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.169473993-04:00

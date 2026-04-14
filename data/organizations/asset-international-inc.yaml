@@ -1,0 +1,17 @@
+organization_name: Asset International, Inc.
+website: https://www.issgovernance.com/privacy-legal/ccpa/
+contact:
+    mail: []
+    email:
+        - address: dataprotectionofficer@issgovernance.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: ISS Market Intelligence or "ISS MI")'
+last_updated: 2026-04-14T03:37:07.145324414-04:00

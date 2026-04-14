@@ -1,0 +1,17 @@
+organization_name: Sharethrough Inc.
+website: https://www.privacy-center.sharethrough.com/en/
+contact:
+    mail: []
+    email:
+        - address: legal@sharethrough.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.159112163-04:00

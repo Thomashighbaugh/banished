@@ -1,0 +1,17 @@
+organization_name: M&R Strategic Services
+website: https://www.mrss.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@mrss.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: M+R)'
+last_updated: 2026-04-14T03:37:07.167981295-04:00

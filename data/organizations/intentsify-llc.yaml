@@ -1,0 +1,17 @@
+organization_name: Intentsify, LLC
+website: https://www.intentsify.io/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: privacy@intentsify.io
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.199420499-04:00

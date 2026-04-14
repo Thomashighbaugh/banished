@@ -1,0 +1,17 @@
+organization_name: People Data Labs, Inc.
+website: https://privacy.peopledatalabs.com/policies?name=privacy-policy
+contact:
+    mail: []
+    email:
+        - address: privacy@peopledatalabs.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.093568189-04:00

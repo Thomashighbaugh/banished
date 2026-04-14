@@ -1,0 +1,15 @@
+organization_name: Klarifi
+website: https://www.klarifi.io/privacy-center
+contact:
+    mail: []
+    email:
+        - address: privacy@klarifi.io
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.321420805-04:00

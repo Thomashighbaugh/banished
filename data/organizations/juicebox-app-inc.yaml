@@ -1,0 +1,17 @@
+organization_name: Juicebox App, Inc.
+website: https://www.juicebox.ai/privacy-center
+contact:
+    mail: []
+    email:
+        - address: privacy@juicebox.work
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.206963411-04:00

@@ -1,0 +1,17 @@
+organization_name: We Inform LLC
+website: https://www.weinform.org/optOut/name/landing
+contact:
+    mail: []
+    email:
+        - address: support@weinform.org
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: TruthRecord)'
+last_updated: 2026-04-14T03:37:07.147086048-04:00

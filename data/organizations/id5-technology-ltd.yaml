@@ -1,0 +1,17 @@
+organization_name: ID5 Technology Ltd
+website: https://www.id5.io/platform-privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@id5.io
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: ID5)'
+last_updated: 2026-04-14T03:37:07.182658357-04:00

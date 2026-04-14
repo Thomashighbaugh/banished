@@ -1,0 +1,17 @@
+organization_name: LexisNexis Risk Solutions FL Inc.
+website: https://risk.lexisnexis.com/state-privacy-act-notice
+contact:
+    mail: []
+    email:
+        - address: consumer.documents@lexisnexisrisk.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.200766699-04:00

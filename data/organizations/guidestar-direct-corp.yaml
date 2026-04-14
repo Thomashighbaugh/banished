@@ -1,0 +1,17 @@
+organization_name: Guidestar Direct, Corp.
+website: https://www.carneydirect.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@carneydirect.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Carney Direct Marketing)'
+last_updated: 2026-04-14T03:37:07.144057227-04:00

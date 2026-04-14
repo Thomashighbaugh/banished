@@ -1,0 +1,17 @@
+organization_name: Vendelux
+website: https://www.vendelux.com/privacy/
+contact:
+    mail: []
+    email:
+        - address: privacy@vendelux.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.141350832-04:00

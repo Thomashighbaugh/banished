@@ -1,0 +1,17 @@
+organization_name: Merkle Inc.
+website: https://www.merkle.com/en/privacy-policy.html
+contact:
+    mail: []
+    email:
+        - address: americas.dpo@dentsu.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.090651552-04:00

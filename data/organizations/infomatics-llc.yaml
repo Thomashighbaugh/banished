@@ -1,0 +1,17 @@
+organization_name: Infomatics LLC
+website: https://www.privatereports.com/optOut/name/landing
+contact:
+    mail: []
+    email:
+        - address: support@privatereports.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Private Reports, Mugshot Look, Public Searcher)'
+last_updated: 2026-04-14T03:37:07.149825737-04:00

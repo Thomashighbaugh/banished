@@ -1,0 +1,17 @@
+organization_name: Labels & Lists, Inc
+website: https://www.l2-data.com/california-privacy-rights-for-california-residents-only/
+contact:
+    mail: []
+    email:
+        - address: scott.semel@L2-data.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: L2, Inc)'
+last_updated: 2026-04-14T03:37:07.106985792-04:00

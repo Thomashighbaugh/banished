@@ -1,0 +1,17 @@
+organization_name: DealerDirect LLC
+website: https://www.forddirectprivacy.com
+contact:
+    mail: []
+    email:
+        - address: dprivacy@forddirect.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: FordDirect)'
+last_updated: 2026-04-14T03:37:07.170349094-04:00

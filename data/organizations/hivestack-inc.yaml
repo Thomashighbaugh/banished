@@ -1,0 +1,17 @@
+organization_name: Hivestack Inc.
+website: https://perion.com/legal/
+contact:
+    mail: []
+    email:
+        - address: privacy@hivestack.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.166450381-04:00

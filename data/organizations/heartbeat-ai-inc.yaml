@@ -1,0 +1,17 @@
+organization_name: Heartbeat.AI Inc
+website: https://www.heartbeat.ai/policy-ccpa
+contact:
+    mail: []
+    email:
+        - address: contact@heartbeat.ai
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.190323183-04:00

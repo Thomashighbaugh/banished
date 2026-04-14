@@ -1,0 +1,17 @@
+organization_name: PublicNSA LLC
+website: https://bigdbm.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@bigdbm.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: BIGDBM)'
+last_updated: 2026-04-14T03:37:07.138059646-04:00

@@ -1,0 +1,17 @@
+organization_name: Digital Safety Products, LLC.
+website: https://www.spyfly.com/help-center/privacy
+contact:
+    mail: []
+    email:
+        - address: privacyinfo@spyfly.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Spyfly, Public Record Reports)'
+last_updated: 2026-04-14T03:37:07.139016227-04:00

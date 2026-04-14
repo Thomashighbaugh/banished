@@ -1,0 +1,17 @@
+organization_name: Windfall Data, Inc.
+website: https://www.windfall.com/your-privacy-choices
+contact:
+    mail: []
+    email:
+        - address: privacy@windfall.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.169031124-04:00

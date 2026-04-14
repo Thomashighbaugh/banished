@@ -1,0 +1,15 @@
+organization_name: Gale
+website: https://cengage.widen.net/view/pdf/hk69f4p7oq/cengage-privacy-notice-october-2020-1508150.pdf?t.download=true&u=lpaabn
+contact:
+    mail: []
+    email:
+        - address: privacy@cengage.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.317993765-04:00

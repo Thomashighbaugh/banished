@@ -1,0 +1,17 @@
+organization_name: eContext.ai LLC
+website: https://www.complementics.com/privacy
+contact:
+    mail: []
+    email:
+        - address: privacy@complementics.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Complementics)'
+last_updated: 2026-04-14T03:37:07.210657052-04:00

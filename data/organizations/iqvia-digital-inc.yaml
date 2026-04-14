@@ -1,0 +1,17 @@
+organization_name: IQVIA Digital Inc.
+website: https://www.iqvia.com/about-us/privacy/ccpa/do-not-sell
+contact:
+    mail: []
+    email:
+        - address: privacyofficer@iqvia.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.18315607-04:00

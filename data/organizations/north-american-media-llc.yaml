@@ -1,0 +1,17 @@
+organization_name: North American Media LLC
+website: https://www.iubenda.com/privacy-policy/13411547
+contact:
+    mail: []
+    email:
+        - address: angelan@namericanmedia.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.185866704-04:00

@@ -1,0 +1,17 @@
+organization_name: adsquare GmbH
+website: https://www.adsquare.com/privacy/us_privacy_supplement/#goto-contact-us
+contact:
+    mail: []
+    email:
+        - address: privacy@adsquare.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.132059346-04:00

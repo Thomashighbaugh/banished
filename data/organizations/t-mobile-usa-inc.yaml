@@ -1,0 +1,17 @@
+organization_name: T-Mobile USA, Inc.
+website: https://www.t-mobile.com/privacy-center
+contact:
+    mail: []
+    email:
+        - address: mmp-privacy@t-mobile.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.158560747-04:00

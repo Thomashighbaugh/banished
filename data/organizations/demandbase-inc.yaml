@@ -1,0 +1,17 @@
+organization_name: Demandbase, Inc.
+website: https://www.demandbase.com/privacy-center.html?ketch_preferences_tab=rightsTab
+contact:
+    mail: []
+    email:
+        - address: privacy@demandbase.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.152534548-04:00

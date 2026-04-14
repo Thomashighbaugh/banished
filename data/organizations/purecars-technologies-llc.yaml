@@ -1,0 +1,17 @@
+organization_name: PureCars Technologies, LLC
+website: https://www.purecars.com/privacy-policy
+contact:
+    mail: []
+    email:
+        - address: privacy@purecars.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: The AutoMiner, TruPayments, PureCars)'
+last_updated: 2026-04-14T03:37:07.177322388-04:00

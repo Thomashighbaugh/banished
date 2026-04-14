@@ -1,0 +1,17 @@
+organization_name: ContactOut
+website: https://www.contactout.com/privacy_data_subjects
+contact:
+    mail: []
+    email:
+        - address: support@contactout.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.208912297-04:00

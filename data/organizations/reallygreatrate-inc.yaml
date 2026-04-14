@@ -1,0 +1,17 @@
+organization_name: ReallyGreatRate Inc
+website: https://privacyportal-eu-cdn.onetrust.com/dsarwebform/942fbf02-bbfe-4a5d-808d-080b06c5651c/3fdf8f1d-7ab3-4a99-bb4e-24965500290d.html
+contact:
+    mail: []
+    email:
+        - address: CCPA@rgrmarketing.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: RGR Marketing)'
+last_updated: 2026-04-14T03:37:07.211385259-04:00

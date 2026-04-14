@@ -1,0 +1,17 @@
+organization_name: Swoop.com, Inc.
+website: https://www.swoop.com/privacy_notice
+contact:
+    mail: []
+    email:
+        - address: privacyrights@swoop.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.201625983-04:00

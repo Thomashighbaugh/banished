@@ -1,0 +1,17 @@
+organization_name: NetWise Data, LLC
+website: https://www.dnb.com/en-us/why-dnb/data-transparency.html
+contact:
+    mail: []
+    email:
+        - address: privacyofficer@dnb.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.200877994-04:00

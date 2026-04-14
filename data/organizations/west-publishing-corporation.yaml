@@ -1,0 +1,17 @@
+organization_name: West Publishing Corporation
+website: https://www.thomsonreuters.com/en/privacy-statement#california
+contact:
+    mail: []
+    email:
+        - address: privacy.enquiries@thomsonreuters.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Thomson Reuters)'
+last_updated: 2026-04-14T03:37:07.152282202-04:00

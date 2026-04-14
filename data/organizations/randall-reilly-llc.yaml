@@ -1,0 +1,17 @@
+organization_name: Randall-Reilly, LLC
+website: https://fusable.com/legal/website-terms-and-privacy-notice/
+contact:
+    mail: []
+    email:
+        - address: privacy@fusable.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Fusable)'
+last_updated: 2026-04-14T03:37:07.178328966-04:00

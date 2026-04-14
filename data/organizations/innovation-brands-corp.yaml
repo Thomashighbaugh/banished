@@ -1,0 +1,17 @@
+organization_name: Innovation Brands Corp
+website: https://www.proxima.ai/privacy
+contact:
+    mail: []
+    email:
+        - address: privacy@proxima.ai
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: DojoMojo)'
+last_updated: 2026-04-14T03:37:07.211636644-04:00

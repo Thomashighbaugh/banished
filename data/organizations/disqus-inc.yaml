@@ -1,0 +1,17 @@
+organization_name: Disqus, Inc.
+website: https://www.disqus.com/data-sharing-settings/
+contact:
+    mail: []
+    email:
+        - address: privacy@disqus.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.175413882-04:00

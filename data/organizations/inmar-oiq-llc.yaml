@@ -1,0 +1,17 @@
+organization_name: Inmar-OIQ, LLC
+website: https://www.inmar.com/about/privacy-policy/owneriq
+contact:
+    mail: []
+    email:
+        - address: privacy@owneriq.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: OwnerIQ)'
+last_updated: 2026-04-14T03:37:07.200093245-04:00

@@ -1,0 +1,17 @@
+organization_name: Terminus Software, Inc.
+website: https://www.terminus.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy@terminus.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Terminus by Demand Science)'
+last_updated: 2026-04-14T03:37:07.146425834-04:00

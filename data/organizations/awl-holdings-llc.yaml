@@ -1,0 +1,17 @@
+organization_name: AWL Holdings, LLC
+website: https://www.awl.com/privacy/
+contact:
+    mail: []
+    email:
+        - address: onlineops@awl.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: All Web Leads, Insurance Quotes)'
+last_updated: 2026-04-14T03:37:07.130391328-04:00

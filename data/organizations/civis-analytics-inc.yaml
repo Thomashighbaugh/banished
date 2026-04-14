@@ -1,0 +1,17 @@
+organization_name: Civis Analytics, Inc.
+website: https://www.civisanalytics.com/privacy-policy/supplemental-privacy-notice/
+contact:
+    mail: []
+    email:
+        - address: dataprotection@civisanalytics.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.172670479-04:00

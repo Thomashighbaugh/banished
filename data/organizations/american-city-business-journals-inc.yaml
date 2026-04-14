@@ -1,0 +1,17 @@
+organization_name: American City Business Journals. Inc.
+website: https://www.acbj.com/privacy
+contact:
+    mail: []
+    email:
+        - address: legal@bizjournals.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.165697729-04:00

@@ -1,0 +1,17 @@
+organization_name: OWMN, LTD.
+website: https://www.thebridgecorp.com/california-residents-ccpa/
+contact:
+    mail: []
+    email:
+        - address: privacy@thebridgecorp.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Bridge)'
+last_updated: 2026-04-14T03:37:07.134874517-04:00

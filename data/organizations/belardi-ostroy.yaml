@@ -1,0 +1,17 @@
+organization_name: Belardi Ostroy
+website: https://www.belardiwong.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy.officer@belardiwong.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Belardi Wong)'
+last_updated: 2026-04-14T03:37:07.122501602-04:00

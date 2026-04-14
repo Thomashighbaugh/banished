@@ -1,0 +1,17 @@
+organization_name: Interactive Data, LLC
+website: https://www.ididata.com/idis-privacy-statement/#privacy
+contact:
+    mail: []
+    email:
+        - address: statebasedprivacy@ididata.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: IDI)'
+last_updated: 2026-04-14T03:37:07.144971103-04:00

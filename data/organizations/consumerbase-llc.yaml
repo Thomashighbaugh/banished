@@ -1,0 +1,17 @@
+organization_name: Consumerbase, LLC
+website: https://www.data-axle.com/do-not-sell-my-data/
+contact:
+    mail: []
+    email:
+        - address: privacy@exactdata.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Exact Data)'
+last_updated: 2026-04-14T03:37:07.147744176-04:00

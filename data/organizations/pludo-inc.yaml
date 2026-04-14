@@ -1,0 +1,17 @@
+organization_name: Pludo Inc.
+website: https://docs.google.com/forms/d/e/1FAIpQLScOd8iS_-UBDvCCZlacasJEj3g-J-VSF-oVLnI9_v2rDA04Sg/viewform
+contact:
+    mail: []
+    email:
+        - address: privacy@cashmereai.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Cashmere)'
+last_updated: 2026-04-14T03:37:07.205559232-04:00

@@ -1,0 +1,17 @@
+organization_name: National Data Analytics, LLC
+website: https://www.publicdatacheck.com/help-center/privacy-requests
+contact:
+    mail: []
+    email:
+        - address: privacyinfo@publicdatacheck.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Public Data Check)'
+last_updated: 2026-04-14T03:37:07.14817774-04:00

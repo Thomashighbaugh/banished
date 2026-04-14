@@ -1,0 +1,15 @@
+organization_name: Venpath
+website: https://www.venpath.net/legal/privacy-notice
+contact:
+    mail: []
+    email:
+        - address: privacy@venpath.net
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.294088895-04:00

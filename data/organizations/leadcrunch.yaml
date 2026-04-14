@@ -1,0 +1,17 @@
+organization_name: LeadCrunch
+website: https://www.getrev.ai/privacy-policy/#notice-to-residents-of-california
+contact:
+    mail: []
+    email:
+        - address: privacy@getrev.ai
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: getrev)'
+last_updated: 2026-04-14T03:37:07.19260082-04:00

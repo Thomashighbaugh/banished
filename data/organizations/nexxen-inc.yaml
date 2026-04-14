@@ -1,0 +1,17 @@
+organization_name: Nexxen Inc.
+website: https://nexxen.com/website-privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacyrights@nexxen.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.087147871-04:00

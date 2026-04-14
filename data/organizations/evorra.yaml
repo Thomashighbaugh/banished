@@ -1,0 +1,15 @@
+organization_name: Evorra
+website: https://evorra.com/privacy-data-policies/product-privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: warren.chang@evorra.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.307384401-04:00

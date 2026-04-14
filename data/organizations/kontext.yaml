@@ -1,0 +1,15 @@
+organization_name: Kontext
+website: https://kontextdata.com/privacy
+contact:
+    mail: []
+    email:
+        - address: info@kontextdata.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.32634101-04:00

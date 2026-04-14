@@ -1,0 +1,17 @@
+organization_name: FIRST ORION CORP
+website: https://firstorion.com/legal/privacy-policy-us/?utm_source=website
+contact:
+    mail: []
+    email:
+        - address: snichols@firstorion.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.157088914-04:00

@@ -1,0 +1,17 @@
+organization_name: Viant US LLC
+website: https://www.viantinc.com/privacy-center/
+contact:
+    mail: []
+    email:
+        - address: CGomeztrejo@viantinc.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Adelphic LLC)'
+last_updated: 2026-04-14T03:37:07.179529161-04:00

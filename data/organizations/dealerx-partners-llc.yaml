@@ -1,0 +1,17 @@
+organization_name: DealerX Partners LLC
+website: https://www.dealerx.com/privacy-options/
+contact:
+    mail: []
+    email:
+        - address: privacy@dealerx.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.096973034-04:00

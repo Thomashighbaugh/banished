@@ -1,0 +1,17 @@
+organization_name: Seamless Contacts, Inc.
+website: https://login.seamless.ai/personalDataRequest
+contact:
+    mail: []
+    email:
+        - address: privacy@seamlessleads.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Seamless.AI)'
+last_updated: 2026-04-14T03:37:07.126201258-04:00

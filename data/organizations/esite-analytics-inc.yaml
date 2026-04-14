@@ -1,0 +1,17 @@
+organization_name: eSite Analytics, Inc.
+website: https://www.kalibrate.com/data-subject-access-request-form/
+contact:
+    mail: []
+    email:
+        - address: privacy@kalibrate.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Kalibrate)'
+last_updated: 2026-04-14T03:37:07.184625976-04:00

@@ -1,0 +1,15 @@
+organization_name: HomeData
+website: https://deepsync.com/privacy-policy/
+contact:
+    mail: []
+    email:
+        - address: privacy.compliance@deepsync.com
+          usage:
+            - ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-13T23:31:54.276362368-04:00

@@ -1,0 +1,17 @@
+organization_name: EproDirect LLC
+website: https://www.eprodirect.com/do-not-sell-my-personal-information/
+contact:
+    mail: []
+    email:
+        - address: optout@eprodirect.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.201307521-04:00

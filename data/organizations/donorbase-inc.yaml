@@ -1,0 +1,17 @@
+organization_name: DonorBase, Inc.
+website: https://www.data-axle.com/do-not-sell-my-data/
+contact:
+    mail: []
+    email:
+        - address: doba_privacy@donorbase.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.147849712-04:00

@@ -1,0 +1,17 @@
+organization_name: Civil Data Research, LLC
+website: https://www.searchpublicrecords.com/help-center/privacy-requests
+contact:
+    mail: []
+    email:
+        - address: privacyinfo@searchpublicrecords.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: 'Data broker registered with California Privacy Protection Agency (DBA: Search Public Records)'
+last_updated: 2026-04-14T03:37:07.154715508-04:00

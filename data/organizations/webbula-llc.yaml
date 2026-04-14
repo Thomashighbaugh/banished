@@ -1,0 +1,17 @@
+organization_name: Webbula, LLC
+website: https://www.webbula.com/privacy-center/
+contact:
+    mail: []
+    email:
+        - address: privacy@webbula.com
+          usage:
+            - delete.ccpa
+            - request.ccpa
+            - donotsell.ccpa
+    form: []
+organization_type:
+    - data_broker
+regulation:
+    - ccpa
+notes: Data broker registered with California Privacy Protection Agency
+last_updated: 2026-04-14T03:37:07.12865571-04:00
